@@ -1,0 +1,4 @@
+# CredData is used only for local benchmarking and validation.
+# Do not push raw benchmark samples because they intentionally contain secret-like values.
+backend/dataset/
+backend/evaluation_reports/
