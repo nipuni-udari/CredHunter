@@ -1,0 +1,40 @@
+[
+  {
+    "Description": "Generic API Key",
+    "StartLine": 12,
+    "EndLine": 12,
+    "StartColumn": 1,
+    "EndColumn": 40,
+    "Match": "API_KEY = \"AKIAIOSFODNN7EXAMPLE\"",
+    "Secret": "AKIAIOSFODNN7EXAMPLE",
+    "File": "config.py",
+    "Commit": "",
+    "Entropy": 3.84,
+    "Author": "",
+    "Email": "",
+    "Date": "",
+    "Message": "",
+    "Tags": [],
+    "RuleID": "generic-api-key",
+    "Fingerprint": "config.py:generic-api-key:12"
+  },
+  {
+    "Description": "AWS Access Token",
+    "StartLine": 5,
+    "EndLine": 5,
+    "StartColumn": 1,
+    "EndColumn": 25,
+    "Match": "aws_secret = \"wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY\"",
+    "Secret": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+    "File": "settings.py",
+    "Commit": "",
+    "Entropy": 4.5,
+    "Author": "",
+    "Email": "",
+    "Date": "",
+    "Message": "",
+    "Tags": [],
+    "RuleID": "aws-access-token",
+    "Fingerprint": "settings.py:aws-access-token:5"
+  }
+]
